@@ -1,0 +1,10 @@
+[IMAGE DETAILS]
+
+Image: org/app:tag
+Last scan: 2025-08-31
+Overall score: HIGH
+
+CVE-2025-XXXXX | CRITICAL | CVSS 9.8 | Affected package: libssl | Fix: upgrade to libssl 1.2.3 | Link: https://cve.mitre.org/...
+CVE-2025-YYYYY | HIGH     | CVSS 7.5 | Affected package: openssh | Fix: patch available
+
+Bulk actions: Create Triage Ticket | Mark Accepted Risk | Export JSON

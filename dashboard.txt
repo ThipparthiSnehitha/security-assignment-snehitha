@@ -1,0 +1,12 @@
+[DASHBOARD - ASCII WIREFRAME]
+
++-----------------------------------------------------------+
+| Vulnerability Dashboard                                   |
+| [Critical: 12] [High: 63] [Medium: 120] [Low: 400]        |
++-----------------------------------------------------------+
+| Trend (7d) graph            | Top 10 Images by critical CVEs|
+| [graph ascii]               | 1. org/app:tag - 4 critical   |
+|                             | 2. org/db:tag - 3 critical    |
++-----------------------------------------------------------+
+| Quick filters: [repo] [severity] [date range] [search]     |
++-----------------------------------------------------------+

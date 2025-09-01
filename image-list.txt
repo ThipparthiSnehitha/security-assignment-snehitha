@@ -1,0 +1,5 @@
+[IMAGE LIST]
+
+Columns: Checkbox | Repo | Tag | Last Scan | Critical | High | Medium | Risk Score | Actions
+
+Actions: View Details | Mark Accepted | Export

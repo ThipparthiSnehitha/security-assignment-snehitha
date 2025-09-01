@@ -1,0 +1,12 @@
+{
+  "scanner": "kubescape",
+  "version": "<replace-with-version>",
+  "scannedAt": "2025-08-31T00:00:00Z",
+  "findings": [
+    {
+      "control": "CIS-1.1",
+      "status": "FAIL",
+      "summary": "Example finding — replace with real output"
+    }
+  ]
+}
